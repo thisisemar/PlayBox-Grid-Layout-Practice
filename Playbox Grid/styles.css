@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(1fr, 2);
+    /* background-color: bisque; */
+    margin: 20px 20px 0px 20px;
+    height: 100vh;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+header {
+    height: 50px;
+    display: grid;
+    grid-template-columns: 350px 100px;
+    justify-content: space-between;
+    /* background-color: teal; */
+    /* color: white; */
+    border-bottom: 1px solid black;
+}
+
+h1 {
+    font-weight: 400;
+    width: 500px;
+}
+
+nav {
+    height: fit-content;
+    align-self: center;
+}
+
+header button {
+    align-content: center;
+}
+
+#content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#video-box {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(113, 113, 113);
+}
+
+#video-section {
+    display: grid;
+    grid-template-columns: 300px;
+    gap: 10px;
+    width: 300px;
+    height: 600px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.thumb {
+    width: 300px;
+    height: 150px;
+    background-color: tomato;
+    justify-content: space-between;
+}
+
+.description {
+    background-color: violet;
+    height: 100px;
+    padding: 10px 0px 10px;
+}
+
+.like-nav {
+    background-color: teal;
+    height: 50px;
+}
+
+#content {
+    gap: 50px;
+}
+
+.pfp {
+    background-color: rgb(42, 122, 165);
+    color: white;
+    width: 100px;
+    height: 100px;
+}
+
+.profile-head {
+    display: grid;
+    grid-template-rows: 100px 50px;
+    gap: 10px;
+    height: 160px;
+}
+
+#header h3 {
+    height: fit-content;
+}
+
+#header {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    background-image: url("imgs/south-park-animated-3840x2160-9373.jpg");
+    background-position: 10% 80%;
+    background-size: cover;
+}
+
+#header button {
+    height: fit-content;
+    width: fit-content;
+    margin-left: 100px;
+}
+
+.pf-nav-list {
+    width: fit-content;
+    align-self: center;
+    display: flex;
+    gap: 10px;
+}
+
+#side-bar {
+    width: 400px;
+    height: fit-content;
+}
+
+#posts {
+    width: 200px;
+    display: grid;
+    grid-template-rows: 100px 200px; 
+}
+
+#posts h4 {
+    padding: 10px 0px 10px 0px;
+}
+
+.post-box {
+    /* background-color: rgb(103, 160, 207); */
+    width: 200px;
+    height: 100px;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.enter-post {
+    width: 200px;
+    height: fit-content;
+}
+
+.enter-post input {
+    width: 200px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+#all-posts {
+    display: grid;
+    grid-template-columns: 200px;
+    width: 209px;
+    height: 350px;
+    overflow: hidden;
+    overflow-y: scroll;
+    
+}
+
